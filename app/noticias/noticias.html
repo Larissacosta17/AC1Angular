@@ -1,0 +1,27 @@
+<h1><p>Noticias</p></h1>
+        <ul>
+        @for (item of noticias; track $index){
+            <li>{{item.titulo}}</li>
+            <li>{{item.autor}}</li> 
+            <li>{{item.data}}</li>
+            <li>{{item.conteudo}}</li>  
+
+            
+       <button (click)="item.like = !item.like; item.contador += item.like ? 1 : +1">
+      {{ item.like ? 'Curtido' : '♡ Curtir' }} ({{ item.contador }})
+    </button>
+            <br> 
+
+            <input [(ngModel)]= "comentario" placeholder="Digite seu ">
+        <p>Você digitou: {{ comentario }} </p>
+
+            <br>
+
+        <br>
+        
+        }    
+        </ul>
+
+
+        
+   
